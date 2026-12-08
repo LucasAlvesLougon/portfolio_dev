@@ -1,6 +1,6 @@
 ---
 title: "Cine Random"
-status: "completed"
+status: "in-production"
 featured: true
 date: "2026-08"
 summary: "Collaborative application for drawing movies and voting as a group, with rooms synchronized through WebSockets."

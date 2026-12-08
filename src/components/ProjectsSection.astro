@@ -15,9 +15,10 @@ const projects = lang === 'pt'
   : await getCollection('projects');
 
 const statusOrder: Record<string, number> = {
-  completed: 1,
-  'in-development': 2,
-  planning: 3,
+  'in-production': 1,
+  completed: 2,
+  'in-development': 3,
+  planning: 4,
 };
 
 const sortedProjects = projects.sort((a, b) => {

@@ -21,11 +21,7 @@ const isMuPonto = project.id.replace(/\.md$/, '') === 'gestao-de-ponto';
 const projectTitle = isMuPonto ? 'MuPonto' : project.data.title;
 
 const t = getTranslations('pt').casePage;
-const statusLabel = project.data.status === 'completed'
-  ? (isMuPonto ? t.status.inProduction : t.status.completed)
-  : project.data.status === 'in-development'
-    ? t.status['in-development']
-    : t.status.planning;
+const statusLabel = t.status[project.data.status];
 
 const displayDate = project.data.date
   ? new Intl.DateTimeFormat(t.dateFormatLocale, { month: 'long', year: 'numeric', timeZone: 'UTC' }).format(new Date(`${project.data.date}-01T00:00:00Z`))
@@ -57,7 +53,7 @@ const displayDate = project.data.date
         </nav>
 
         <div class="project-hero-main">
-          <p class:list={['project-state', { 'project-state-live': isMuPonto }]}>
+          <p class:list={['project-state', { 'project-state-live': project.data.status === 'in-production' }]}>
             {statusLabel}{displayDate && <><span aria-hidden="true"> · </span><time datetime={project.data.date}>{displayDate}</time></>}
           </p>
           <h1 id="project-title">{projectTitle}</h1>

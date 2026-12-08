@@ -1,6 +1,6 @@
 ---
 title: "MuPonto — Gestão de Ponto Eletrônico"
-status: "completed"
+status: "in-production"
 featured: true
 date: "2026-09"
 summary: "Aplicação web de controle de jornada com registro de entradas, intervalos e saídas, cálculo de saldo e histórico de ajustes."

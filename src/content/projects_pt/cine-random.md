@@ -1,6 +1,6 @@
 ---
 title: "Cine Random"
-status: "completed"
+status: "in-production"
 featured: true
 date: "2026-08"
 summary: "Aplicação colaborativa para sortear filmes e votar em grupo, com salas sincronizadas por WebSockets."

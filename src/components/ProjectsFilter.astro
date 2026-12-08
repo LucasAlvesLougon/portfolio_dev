@@ -4,7 +4,7 @@ import { getTranslations, type Locale } from '@/i18n/translations';
 interface ProjectItemData {
   slug: string;
   title: string;
-  status: 'completed' | 'in-development' | 'planning';
+  status: 'completed' | 'in-production' | 'in-development' | 'planning';
   date?: string;
   summary: string;
   technologies: string[];
@@ -22,14 +22,21 @@ interface Props {
 const { projects, lang = 'en' } = Astro.props;
 const t = getTranslations(lang).projects;
 
-const filterOptions = [
+const allFilterOptions = [
   { value: 'all', label: t.filters.all },
+  { value: 'in-production', label: t.filters['in-production'] },
   { value: 'completed', label: t.filters.completed },
   { value: 'in-development', label: t.filters['in-development'] },
   { value: 'planning', label: t.filters.planning },
 ] as const;
 
+// Only offer filters for stages that have at least one project.
+const filterOptions = allFilterOptions.filter(
+  (option) => option.value === 'all' || projects.some((project) => project.status === option.value),
+);
+
 const statusLabels: Record<string, string> = {
+  'in-production': t.status['in-production'],
   completed: t.status.completed,
   'in-development': t.status['in-development'],
   planning: t.status.planning,
@@ -61,8 +68,8 @@ const statusLabels: Record<string, string> = {
           data-project-slug={project.slug}
         >
           <div class="project-meta">
-            <span class={isMuPonto ? 'project-status-live' : undefined}>
-              {isMuPonto ? t.status.inProduction : statusLabels[project.status]}
+            <span class={project.status === 'in-production' ? 'project-status-live' : undefined}>
+              {statusLabels[project.status]}
             </span>
             {project.date && <time datetime={project.date}>{project.date}</time>}
           </div>

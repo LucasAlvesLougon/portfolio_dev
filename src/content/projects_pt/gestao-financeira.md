@@ -1,6 +1,6 @@
 ---
 title: "Gestão Financeira Pessoal"
-status: "in-development"
+status: "in-production"
 featured: true
 date: "2026-12"
 summary: "MVP funcional para lançar receitas e despesas em segundos: valores precisos ao centavo, importação de extrato CSV, controle de dívidas e painel com a saúde financeira do mês."

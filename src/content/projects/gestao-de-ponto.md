@@ -1,6 +1,6 @@
 ---
 title: "MuPonto - Electronic Time Tracking"
-status: "completed"
+status: "in-production"
 featured: true
 date: "2026-09"
 summary: "Web application for time tracking with clock-ins, breaks, and clock-outs, balance calculations, and an adjustment history."

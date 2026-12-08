@@ -4,7 +4,7 @@ import { z } from 'astro/zod';
 
 const projectSchema = z.object({
   title: z.string(),
-  status: z.enum(['completed', 'in-development', 'planning']),
+  status: z.enum(['completed', 'in-production', 'in-development', 'planning']),
   featured: z.boolean().default(false),
   date: z.string().optional(),
   summary: z.string(),

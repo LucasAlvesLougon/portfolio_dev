@@ -1,6 +1,6 @@
 ---
 title: "Personal Finance Management"
-status: "in-development"
+status: "in-production"
 featured: true
 date: "2026-12"
 summary: "Working MVP for recording income and expenses in seconds: cent-precise values, CSV statement import, debt tracking, and a dashboard of the month's financial health."
