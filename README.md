@@ -93,7 +93,7 @@ web_portfolio/
 
 ### Prerequisites
 
-- [Node.js](https://nodejs.org/) version 22.22 or newer
+- [Node.js](https://nodejs.org/) version 22.23.5 or newer
 - [npm](https://www.npmjs.com/) or [pnpm](https://pnpm.io/)
 
 ### 1. Clone the repository and install dependencies
