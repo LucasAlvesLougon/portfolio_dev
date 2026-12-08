@@ -3,7 +3,7 @@
   "type": "module",
   "version": "1.0.0",
   "engines": {
-    "node": ">=22.22.0"
+    "node": ">=22.23.4"
   },
   "description": "Software engineering portfolio and case studies by Lucas Mateus Alves Lougon",
   "scripts": {
