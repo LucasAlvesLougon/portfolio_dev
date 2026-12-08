@@ -20,6 +20,7 @@ skills:
   - "User data isolation"
   - "Automated tests (169 backend + 30 frontend)"
 links:
+  demo: "https://gestaofinanceira-production-7dc36770.up.railway.app/"
   repository: "https://github.com/LucasAlvesLougon/gestao_financeira"
 ---
 
